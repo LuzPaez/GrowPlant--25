@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Growplant</string>
+    <string name="descripcion">descripcion</string>
+    <string name="regresar">Regresar</string>
+    <string name="configuraci_n">Configuración</string>
+    <string name="toca_la_imagen_para_cambiar_la_foto_de_perfil">Toca la imagen para cambiar la foto de perfil</string>
+    <string name="nombre_de_usuario">Nombre de usuario</string>
+    <string name="actualizar_datos">Actualizar datos</string>
+    <string name="define_tu_objetivo_de_cultivo">Define tu objetivo de cultivo</string>
+    <string name="guardar_objetivo">Guardar Objetivo</string>
+    <string name="selecciona_un_objetivo_de_cultivo">Selecciona un objetivo de cultivo</string>
+    <string name="nueva_contrase_a">Nueva contraseña</string>
+    <string name="tambi_n_puedes_eliminar_tu_cuenta_permanentemente">También puedes eliminar tu cuenta permanentemente.</string>
+    <string name="eliminar_cuenta">Eliminar Cuenta</string>
+    <string name="gesti_n_de_cuenta">Gestión de cuenta</string>
+    <string name="acepto_los_t_rminos_y_condiciones_y_la_pol_tica_de_privacidad">Acepto los términos y condiciones y la política de privacidad</string>
+    <string name="puntaje_0_10000">Puntaje: 0 / 10000</string>
+    <string name="est_s_m_s_cerca_de_lograrlo">¡Estás más cerca de lograrlo!</string>
+    <string name="has_completado_x_actividades">Has completado X actividades</string>
+    <string name="guardar_cambios">Guardar Cambios</string>
+    <string name="confirmar_contrase_a">Confirmar contraseña</string>
+    <string name="correo_electr_nico">Correo electrónico</string>
+    <string name="nuevo_nombre">Nuevo nombre</string>
+</resources>

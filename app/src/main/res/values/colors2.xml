@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!--  Colores neutros -->
+    <color name="blanco">#FFFFFFFF</color>
+    <color name="negro">#FF000000</color>
+
+    <!-- Colores base de la marca -->
+    <color name="verde_principal">#4CAF50</color>            <!-- Verde natural principal -->
+    <color name="verde_oscuro">#2E7D32</color>               <!-- Verde profundo (botones, barra de estado) -->
+    <color name="verde_suave">#A5D6A7</color>                <!-- Verde suave para fondos -->
+    <color name="verde_secundario">#8BC34A</color>           <!-- Verde lima (acentos) -->
+    <color name="amarillo_acento">#FFC107</color>            <!-- Amarillo cálido (detalles o alertas suaves) -->
+
+    <!--  Colores de superficie y fondo -->
+    <color name="fondo_claro">#F9FFF9</color>                <!-- Fondo principal, con toque verdoso -->
+    <color name="superficie_blanca">#FFFFFF</color>          <!-- Superficies y tarjetas -->
+    <color name="superficie_resaltada">#E8F5E9</color>       <!-- Variante para zonas destacadas -->
+    <color name="texto_sobre_fondo">#1B5E20</color>          <!-- Texto sobre el fondo -->
+    <color name="texto_sobre_superficie">#2E7D32</color>     <!-- Texto sobre tarjetas -->
+
+    <!--  Texto -->
+    <color name="texto_principal">#1B5E20</color>            <!-- Texto principal -->
+    <color name="texto_secundario">#4E734E</color>           <!-- Texto secundario -->
+    <color name="texto_sugerencia">#7BA47A</color>           <!-- Placeholders o sugerencias -->
+
+    <!--  Estados y advertencias -->
+    <color name="color_error">#E57373</color>                <!-- Errores -->
+    <color name="color_advertencia">#FBC02D</color>          <!-- Advertencias -->
+    <color name="color_exito">#66BB6A</color>                <!-- Éxitos o confirmaciones -->
+
+    <!-- Progresos de crecimiento -->
+    <color name="crecimiento_inicial">#C8E6C9</color>        <!-- Etapa inicial -->
+    <color name="crecimiento_semilla">#81C784</color>        <!-- Germinando -->
+    <color name="crecimiento_hoja">#4CAF50</color>           <!-- En crecimiento -->
+    <color name="crecimiento_brote">#388E3C</color>          <!-- Fuerte -->
+    <color name="crecimiento_flor">#2E7D32</color>           <!-- Maduro -->
+    <color name="crecimiento_oro">#FFD700</color>            <!-- Logro máximo -->
+
+    <!-- Colores complementarios naturales -->
+    <color name="tierra_marron">#795548</color>              <!-- Tierra o macetas -->
+    <color name="cielo_azul">#81D4FA</color>                 <!-- Detalles de frescura -->
+    <color name="sol_amarillo">#FFF59D</color>               <!-- Energía y vitalidad -->
+    <color name="hoja_verdeazulada">#26A69A</color>          <!-- Verde azulado para íconos -->
+
+</resources>

@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.GrowPlant_2025" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Colores principales -->
+        <item name="colorPrimary">#66BB6A</item>
+        <item name="colorOnPrimary">#E8F5E9</item>
+        <item name="colorPrimaryContainer">#2E7D32</item>
+
+        <item name="colorSecondary">#81C784</item>
+        <item name="colorOnSecondary">#E8F5E9</item>
+        <item name="colorSecondaryContainer">#33691E</item>
+
+        <!-- Fondo y texto -->
+        <item name="android:colorBackground">#121212</item>
+        <item name="colorSurface">#1E1E1E</item>
+        <item name="colorOnSurface">#C8E6C9</item>
+        <item name="android:textColor">#C8E6C9</item>
+    </style>
+</resources>

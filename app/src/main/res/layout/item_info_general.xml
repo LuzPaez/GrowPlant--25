@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardElevation="5dp"
+    app:cardCornerRadius="30dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- Imagen de planta -->
+        <ImageView
+            android:id="@+id/iv_planta_general"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Imagen de planta" />
+
+        <!-- Nombre común -->
+        <TextView
+            android:id="@+id/tv_nombre_comun"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre común"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Nombre científico -->
+        <TextView
+            android:id="@+id/tv_nombre_cientifico"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre científico"
+            android:textSize="14sp"
+            android:textStyle="italic"
+            android:textColor="@android:color/darker_gray"/>
+
+        <!-- Familia / Categoría -->
+        <TextView
+            android:id="@+id/tv_familia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Familia"
+            android:textSize="13sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Botón Ver más -->
+        <Button
+            android:id="@+id/btn_ver_mas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ver más"
+            android:layout_marginTop="8dp"
+            android:layout_gravity="end"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,53 @@
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardElevation="4dp"
+    app:cardCornerRadius="12dp"
+    app:strokeWidth="1dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:padding="12dp">
+
+        <!-- Imagen circular de la insignia -->
+        <ImageView
+            android:id="@+id/imgInsignia"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Imagen de la insignia"
+            android:background="@drawable/circle_bg"
+            android:clipToOutline="true"/>
+
+        <!-- Nombre de la insignia -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvNombreInsignia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre Insignia"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="@color/md_theme_onPrimaryContainer"
+            android:gravity="center"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Descripción de la insignia -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvDescripcionInsignia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Descripción de la insignia"
+            android:textSize="14sp"
+            android:textColor="@color/md_theme_onPrimaryContainer"
+            android:gravity="center"
+            android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

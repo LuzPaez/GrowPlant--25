@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.GrowPlant_2025" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Colores principales -->
+        <item name="colorPrimary">#4CAF50</item> <!-- Verde principal -->
+        <item name="colorOnPrimary">#FFFFFF</item> <!-- Texto sobre botones verdes -->
+        <item name="colorPrimaryContainer">#A5D6A7</item> <!-- Fondo suave para contenedores -->
+
+        <item name="colorSecondary">#81C784</item>
+        <item name="colorOnSecondary">#1B5E20</item>
+        <item name="colorSecondaryContainer">#C8E6C9</item>
+
+        <!-- Colores de fondo -->
+        <item name="android:colorBackground">#F9FFF9</item> <!-- Blanco verdoso natural -->
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#1B5E20</item>
+
+        <!-- Texto -->
+        <item name="android:textColor">#1B5E20</item>
+        <item name="titleTextColor">#17654D</item>
+
+
+    </style>
+
+    <style name="Theme.GrowPlant_2025" parent="Base.Theme.GrowPlant_2025" />
+</resources>
