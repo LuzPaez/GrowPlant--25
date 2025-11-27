@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "nombreCientifico": "Beta vulgaris L. var. cicla",
+    "nombreComun": "Acelga",
+    "familia": "Amaranthaceae",
+    "urlImagen": "https://www.ecured.cu/images/a/a7/Acelga_2.jpg",
+    "resumenGeneral": "Hierba cultivada originaria de Europa, con hojas grandes y comestibles, rica en vitaminas y minerales.",
+    "descripcionBotanica": "Planta herbácea en roseta, 30-50 cm de alto. Hojas grandes, brillantes, gruesas, con nervaduras pronunciadas y bordes irregulares. Pecíolos aplanados y comestibles. Tallo de 13-13,95 mm de diámetro. Semillas marrón claro, 4-5 mm, fruto semirredondo.",
+    "propiedadesYUsos": {
+      "alimenticio": true,
+      "medicinal": true,
+      "ornamental": false
+    },
+    "cultivoYRiego": "Riego suave constante durante el crecimiento; se puede usar riego por goteo o manual. Suelo con pH 6.0-6.5, profundidad 0.5 m. Temperatura óptima 15-18 °C. Ciclo de germinación de 6 a 13 días, cosecha a 60-70 días con hojas de 20-30 cm.",
+    "cosechaYManejo": "Cosecha manual o cortando hojas con tijeras de poda. Producción mayor en baldes y botellas según condiciones de contenedor. Evitar daños al extraer raíces. Mantener limpieza de malezas y manejo sanitario de plagas y enfermedades según recomendaciones."
+  },
+  {
+    "id": 2,
+    "nombreCientifico": "Amaranthus caudatus L.",
+    "nombreComun": "Amaranto",
+    "familia": "Amaranthaceae",
+    "urlImagen": "https://gardenbeast.com/wp-content/uploads/2021/03/Amaranthus-Caudatus-flowers.jpg",
+    "resumenGeneral": "Planta herbácea que puede alcanzar entre 1.5-2 m de alto, hojas verdes-purpúreas y espigas de color púrpura en ápice y axilas.",
+    "descripcionBotanica": "Raíz principal con ramificaciones, tallo cilíndrico y anguloso, hojas ovales y pecioladas, flores vistosas en espiga, frutos en cápsulas, semillas 1-1.5 mm.",
+    "propiedadesYUsos": {
+      "alimenticio": true,
+      "medicinal": false,
+      "ornamental": false
+    },
+    "cultivoYRiego": "Humedad constante en germinación y primeros 30 días; riego en la mañana o cielo nublado; tolera humedad limitada después de establecida.",
+    "cosechaYManejo": "Cosecha cuando hojas secas y granos maduros. Corte manual, trilla y secado al sol o secadora. Retirar impurezas."
+  },
+
+  {
+      "id": 3,
+      "nombreCientifico": "Cucurbita pepo L.",
+      "nombreComun": "Calabacín",
+      "familia": "Curcubitaceae",
+      "urlImagen": "https://1.bp.blogspot.com/-7yBq9-tUd4I/XIL22UdM_BI/AAAAAAAA_ds/JDQ_KhyimsYs5RdWrWsv7hB9pql0UlDNACLcBGAs/s1600/Pumpkin-Cucurbita-pepo-02.jpg",
+      "resumenGeneral": "Planta herbácea de tallo cilíndrico y hojas palmeadas, flores unisexuales y frutos comestibles de tamaño pequeño.",
+      "descripcionBotanica": "Raíz principal bien desarrollada, tallo cilíndrico y peloso, hojas palmeadas con cinco lóbulos, flores unisexuales, fruto pepónide carnoso con semillas blancas-amarillentas.",
+      "propiedadesYUsos": {
+        "alimenticio": true,
+        "medicinal": true,
+        "ornamental": false
+      },
+      "cultivoYRiego": "Siembra directa o por plántula; riego por goteo superficial; luz plena; humedad relativa 65-80%; temperaturas entre 18-25 °C.",
+      "cosechaYManejo": "Cosecha a los 58-65 días según madurez, recolección continua 4-6 semanas, 2 cosechas semanales. Podas y control de arvenses para mejor desarrollo."
+  },
+  {
+      "id": 4,
+      "nombreCientifico": "Peperomia subspathulata Yunck.",
+      "nombreComun": "Canelón",
+      "familia": "Piperaceae",
+      "urlImagen": "https://tse1.mm.bing.net/th/id/OIP.KpDLpYjr5GZK4PZ3UUv7uQHaLH?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "resumenGeneral": "Planta herbácea con hojas y tallos carnosos, de olor dulce a canela. Sus hojas son verticiladas de color verde oscuro, y se propaga vegetativamente.",
+      "descripcionBotanica": "Hojas enteras, lisas, verde oscuro en haz y verde claro en envés, con venación paralela. Tallo erecto, verde o morado, débil y aromático. Inflorescencias en amentos cortos, flores apétalas y unisexuales. No produce frutos ni semillas.",
+      "propiedadesYUsos": {
+        "alimenticio": true,
+        "medicinal": true,
+        "ornamental": true
+      },
+      "cultivoYRiego": "Propagación vegetativa por esquejes de tallo apical de 15-20 cm, inclinados 45° en sustrato de tierra negra y compost 3:2. Luz indirecta, riego moderado, mantener raíces húmedas.",
+      "cosechaYManejo": "Se inicia formación de raíces a los 30 días; mortalidad de esquejes 11.48%, formación de raíces 95%. Usar contenedores adecuados: baldes, botellas, canastillas o camas. Fertilización líquida semanal; control de plagas como cochinillas, ácaros, trips y orugas fitófagas. Bajo condiciones del Jardín Botánico no se evidencian enfermedades significativas."
+  },
+
+  {
+      "id": 5,
+      "nombreCientifico": "Tropaeolum majus L.",
+      "nombreComun": "Capuchina",
+      "familia": "Tropaeolaceae",
+      "urlImagen": "https://tse4.mm.bing.net/th/id/OIP.hGQsVy1Tds4lZZ0ysVV6dwHaHW?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "resumenGeneral": "Planta perenne originaria de Suramérica, con hojas redondeadas en forma de paraguas, tallos delgados y flores de colores naranja o amarillo. Se adapta a diferentes climas y altitudes.",
+      "descripcionBotanica": "Hojas redondeadas con venación palmeada, tallos delgados y muy ramificados. Flores con cinco pétalos, frutos semirredondos y semillas crema o marrón claro de 4-5 mm. Propagación principalmente por semilla y brotes vegetativos.",
+      "propiedadesYUsos": {
+        "alimenticio": true,
+        "medicinal": true,
+        "ornamental": true
+      },
+      "cultivoYRiego": "Siembra por semilla o brotes vegetativos, a una profundidad de 2 veces el tamaño de la semilla. Germina entre 14-20 días a 15 °C. Riego profundo moderado, evitar exceso de humedad, luz plena o sombra parcial.",
+      "cosechaYManejo": "Cosecha hojas y flores durante todo el año; inicio a los 50 días. Almacenamiento en refrigeración hasta 3 semanas. Control de plagas: áfidos, gusanos, orugas, babosas y trips; enfermedades: Cladosporium sp., virus de mosaico y mildiu polvoso. Contenedores recomendados: baldes, canastillas, botellas y camas. Producción aproximada: 1000 flores por 0.5 km² o 1 kg/m² de hojas."
+    },
+    {
+      "id": 6,
+      "nombreCientifico": "Allium ampeloprasum L.",
+      "nombreComun": "Cebolla Puerro",
+      "familia": "Amaryllidaceae",
+      "urlImagen": "https://cdn.pixabay.com/photo/2012/03/02/00/45/leek-20912_1280.jpg",
+      "resumenGeneral": "Planta originaria de Europa y Asia Occidental, cultivada en todo el mundo. Es una hortaliza comestible, con hojas planas que forman un falso tallo cilíndrico y bulbos ovoides.",
+      "descripcionBotanica": "Hojas sólidas, planas y dobladas en la punta, de 15 a 25 cm. Tallo cilíndrico formado por peciolos envolventes, de 12 a 138 cm. Bulbo ovoide de 13-43 x 11-45 mm. Flores agrupadas en inflorescencia esférica, rosadas o púrpuras. Fruto tipo cápsula con 1-2 semillas, negras de 3-3,6 x 1,5-1,6 mm.",
+      "propiedadesYUsos": {
+        "alimenticio": true,
+        "medicinal": true,
+        "otrosUsos": ["cosméticos"]
+      },
+      "cultivoYRiego": "Propagación sexual (semilla) y vegetativa (bulbos). Siembra a 1,5-2 cm de profundidad. Germinación de 8 a 26 días según condiciones. Ciclo de cultivo: 120-150 días. Suelo fértil, buen drenaje, pH 6,5-7. Riego diario o cada dos días, evitando déficit o exceso de agua.",
+      "cosechaYManejo": "Cosecha cuando la planta alcanza 30 cm y 5-8,5 cm de diámetro. Lavar y recortar raíces y hojas verdes. Almacenamiento a 0 °C y 95% humedad por hasta 2 meses. Plagas: trips, minador de hoja, ácaros, larva de polilla. Enfermedades: roya, mildiu, pudrición blanca, nemátodos, mohos y hongos varios. Uso de caldo microbiano como agente controlador de plagas y enfermedades. Contenedores: semilleros en bandejas de germinación enteras o divididas."
+    },
+
+    {
+      "id": 7,
+      "nombreCientifico": "Allium schoenoprasum L.",
+      "nombreComun": "Cebollín",
+      "familia": "Amaryllidaceae",
+      "urlImagen": "https://th.bing.com/th/id/R.5c238759e5260cb521bb19449525bcb8?rik=laLKgYZcpY1nsw&pid=ImgRaw&r=0",
+      "resumenGeneral": "Hierba originaria de Eurasia y Norteamérica, perenne, de tallos huecos y delgados, hojas cilíndricas verdes, aromáticas con sabor suave a cebolla. Crece en plantas compactas de 30 a 50 cm de altura.",
+      "descripcionBotanica": "Hojas cilíndricas, huecas, hasta 30 cm de largo. Hijuelos en la base de 1 a 20. Raíces poco profundas, hasta 25 cm. Flores violáceas, duración de 3-5 semanas. Fruto tipo cápsula liberando semillas negras rugosas. Semillas y bulbillos como material de propagación.",
+      "propiedadesYUsos": {
+        "alimenticio": true,
+        "medicinal": true,
+        "ornamental": true,
+        "otrosUsos": ["decoración de platos"]
+      },
+      "valorNutricional": {
+        "energia": "30 kcal/100g",
+        "proteina": "3,3 g/100g",
+        "carbohidratos": "4,4 g/100g",
+        "vitaminas": ["A","B1","B2","B6","B9","C","K"],
+        "minerales": ["Calcio","Hierro","Magnesio","Fósforo","Potasio","Zinc","Manganeso","Cobre"],
+        "pH": 6.6,
+        "acidezTitulable": "0,2233%",
+        "grasa": "0,5 g",
+        "fibraCruda": "2,3 g",
+        "acidoAscorbico": "60 mg"
+      },
+      "cultivoYRiego": "Propagación sexual (semillas) y asexual (division de bulbillos). Siembra directa, trasplante o bulbillos. Profundidad de siembra: semillas 1 cm, bulbillos 3,5-4 cm. Temperatura óptima 18-24°C. Germinación: 6-14 días según condiciones. Riego diario o cada dos días según etapa de crecimiento. Trasplante entre 40 y 50 días, altura mínima 5 cm. Exposición solar: directa. Densidad de siembra mínima: 5 cm entre plantas.",
+      "manejoNutricional": "Requiere nitrógeno y fósforo para buen desarrollo. Compost y lombricompost favorecen crecimiento y balancean pH. Aplicación de fertilizantes orgánicos recomendada en invernadero.",
+      "manejoSanitario": "Plagas: ácaros, áfidos, babosas, minadores, trips. Enfermedades: Alternaria, Botrytis cinerea, Fusarium, Peronospora, Phytium, Phytophthora, Puccinia, Rhizoctonia, Sclerotium. En Jardín Botánico se aplicaron extractos de neem y alcaloides vegetales, además de trampas amarillas para control cultural.",
+      "cosechaYManejo": "Primer corte a las 8 semanas, altura mínima del tallo 13-17 cm, dejar 3 cm para rebrote. Hojas turgentes, tallos 0,6-1,3 cm de diámetro. Cortes cada 4-5 semanas, 8-10 cosechas al año. Producción en huertas urbanas: 1,5-2 kg/m². Herramientas de corte desinfectadas."
+    }
+
+
+]
